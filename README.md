@@ -1,0 +1,1 @@
+Modi robot firmware (own XiaoZhi build + RE). See wiki modi-own-firmware-asbuilt-20261204.
